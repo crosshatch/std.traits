@@ -1,6 +1,6 @@
 ---
 name: one-requirement-per-trait
-path: "**/*traits/*.md"
+path: "**/*.trait"
 content: "^assertion:"
 subject: The assertion of a trait definition.
 assertion: The assertion states one practice. Each sentence states that practice, bounds its scope or gives an exception to it. Requirements that code can violate independently of one another, and that different changes would fix, are separate traits. Several clauses are still one practice when one fix satisfies them together, or when they are the cases of one rule, such as the forms a value may take or the places a rule applies.
