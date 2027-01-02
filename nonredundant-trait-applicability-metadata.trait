@@ -1,6 +1,6 @@
 ---
 name: nonredundant-trait-applicability-metadata
-path: "**/*traits/*.md"
+path: "**/*.trait"
 content: "^subject:"
 subject: The subject field of trait definitions. Overlap between a subject and its assertion is out of scope.
 assertion: The parts of a subject are complementary. Its opening sentence identifies what to assess, and later sentences add circumstances and independent exceptions without repeating the opening sentence or restating its negation. A sentence that adds no restriction is omitted, and a restriction to kinds of file is expressed in the path field, not the subject.

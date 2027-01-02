@@ -1,6 +1,6 @@
 ---
 name: trait-purposes-state-consequences
-path: "**/*traits/*.md"
+path: "**/*.trait"
 subject: The purpose field of trait definitions.
 assertion: "The purpose names what following the trait gains or what breaking it costs: an effect on a reader, a user, an agent or the running system that the assertion does not already state. It does not restate the assertion as a fact or as a goal, and it does not rest on a bare quality such as consistency, clarity or cleanliness without saying what stays consistent or clear and what that spares someone."
 purpose: The agent reads the purpose to decide cases the assertion did not foresee and whether a finding is a real violation. A purpose that repeats the assertion leaves it nothing to reason from, so the trait is applied by its letter alone.

@@ -1,6 +1,6 @@
 ---
 name: content-filters-for-marked-trait-subjects
-path: "**/*traits/*.md"
+path: "**/*.trait"
 content: "^subject:"
 subject: The content field of trait definitions that have a subject, judged against what the subject and assertion say the trait is about. A trait whose path names single files or one small directory of a project is out of scope.
 assertion: "When every file the trait could find a violation in must contain some recognizable text, such as an API name, a keyword, a call or an import that the subject or assertion names, the trait has a content field whose patterns match that text. The patterns cover every spelling in which a violation can appear, so no violating file is filtered out: a pattern that is too narrow is a violation, and one that also matches unrelated files is not. A trait has no content field when its subject has no such text, as with naming, placement, structure or the absence of something."

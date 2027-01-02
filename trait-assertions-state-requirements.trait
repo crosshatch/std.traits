@@ -1,6 +1,6 @@
 ---
 name: trait-assertions-state-requirements
-path: "**/*traits/*.md"
+path: "**/*.trait"
 content: "^assertion:"
 subject: The assertion field of trait definitions.
 assertion: 'The assertion says what must be true of conforming code, as a statement such as "The module lives in Tables/" or as a firm instruction such as "Pass compatible functions directly". It is not advice or a preference the code may weigh: it does not rest on "Prefer", "Consider", "Try to", "should generally" or "where it reads better" without also saying when the alternative is a violation. "Prefer X over Y" is fine when the assertion states the cases in which Y is still allowed, so that every other use of Y is a violation.'
